@@ -1,0 +1,365 @@
+/* --- البداية: Small screens (sm) - 640px --- */
+@media (min-width: 640px) {
+  /* strat content */
+  .content .grid {
+    grid-template-areas: "flex  status status status status flex1 flex1 flex1";
+  }
+  .content .grid .status {
+    text-align: start;
+    align-content: center;
+    padding: 5px;
+    margin-top: 26px;
+    width: 60px;
+    height: 30px;
+    margin-right: 16px;
+  }
+  .content .grid .flex {
+    align-items: center;
+  }
+  .content .grid .flex1 .image {
+    width: 140px;
+    height: 59px;
+    display: flex;
+    gap: 5px;
+  }
+  .content .grid .image .text {
+    width: 75px;
+    align-content: center;
+  }
+  .content .grid .flex1 .image img {
+    width: 50px;
+    height: 40px;
+  }
+  .content .grid .image .text .p1 {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: oklch(0.21 0.034 264.665);
+  }
+  .content table {
+    width: 100%;
+  }
+  .content .table .flex1 .p1 {
+    font-size: 18px;
+  }
+  .content .table .flex1 span {
+    font-size: 14px;
+  }
+  .content table th {
+    font-size: 14px;
+  }
+  .content .table table .flex5 .p1 {
+    font-size: 14px;
+  }
+  .content .table table td .p9 {
+    font-size: 14px;
+  }
+  .content .table table td .p11 {
+    font-size: 14px;
+  }
+  /* end content */
+}
+/* --- النهاية: Small screens (sm) --- */
+
+/* --- البداية: Medium screens (md) - 768px --- */
+@media (min-width: 768px) {
+  /* start small aside */
+  .small {
+    right: 0;
+  }
+  /* end small aside */
+  /* start content */
+  .content {
+    margin-right: 60px;
+    width: calc(100% - 60px);
+  }
+  .content .grid .image .text .p1 {
+    font-size: 14px;
+  }
+  .content .grid .image .text .p2 {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: oklch(0.551 0.027 264.364);
+  }
+  .content .grid .flex1 .image {
+    width: 159px;
+    height: 59px;
+    justify-content: space-between;
+  }
+  .content .grid .flex1 .icons .fa-magnifying-glass,
+  .content .grid .flex1 .icons .fa-bell {
+    width: 42px;
+    height: 42px;
+    font-size: 17px;
+  }
+  .content .grid .flex .fa-coins {
+    width: 60px;
+    font-size: 21px;
+    height: 60px;
+  }
+  .content .flex50 .box {
+    width: 30%;
+}
+.content .flex50 .box .p5 {
+    font-size: 24px;
+}
+  .content .grid .flex .p1 {
+    font-size: 36px;
+  }
+  .content .grid .flex .p2 {
+    font-size: 14px;
+  }
+  .content .grid .status {
+    width: 75px;
+    height: 35px;
+    font-size: 14px;
+    margin-right: 20px;
+  }
+  .content .grid {
+    grid-template-areas: "flex status flex1 flex1 flex1 flex1 ";
+    padding: 30px;
+  }
+  .content .grid .flex1 .icons .fa-bell::after {
+    padding: 3px;
+    padding-left: 5px;
+    padding-right: 5px;
+    font-size: 13px;
+  }
+  .content .flex2 .box {
+    width: 31%;
+  }
+  .content .flex2 .box .p5 {
+    font-size: 24px;
+  }
+  .content .view .box2 .flex8 .div1 {
+    width: 100%;
+  }
+  .content .view .box2 .flex8 .div2 {
+    width: 100%;
+    text-align: end;
+  }
+  .content .view .box3 .flex10 .hello {
+    width: 100%;
+  }
+  .content .view .box3 .flex10 .num {
+    width: 100%;
+    text-align: end;
+  }
+  .content .summary .box3 .flex10 .hello {
+    width: 100%;
+  }
+  .content .summary .box3 .flex10 .num {
+    width: 100%;
+    text-align: end;
+  }
+  /* end content */
+  .container {  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+  gap: 10px 10px;
+  grid-auto-flow: row;
+  grid-template-areas: 
+    "col1 col1 col1 col1 col1 col1 col1 col1 col1 col1 col1 col1"
+    "col2 col2 col2 col2 col2 col2 col2 col2 col2 col2 col2 col2"
+    "col7 col7 col7 col7 col7 col7 col3 col3 col3 col3 col3 col3"
+    "col4 col4 col4 col4 col4 col4 col4 col4 col4 col4 col4 col4"
+    "col4 col4 col4 col4 col4 col4 col4 col4 col4 col4 col4 col4"
+    "col8 col8 col8 col8 col8 col8 col5 col5 col5 col5 col5 col5"
+    "col6 col6 col6 col6 col6 col6 col9 col9 col9 col9 col9 col9"
+    "col6 col6 col6 col6 col6 col6 col9 col9 col9 col9 col9 col9"; 
+}
+
+.col1 { grid-area: col1; }
+
+.col2 { grid-area: col2; }
+
+.col3 { grid-area: col3; }
+
+.col7 { grid-area: col7; }
+
+.col4 { grid-area: col4; }
+
+.col8 { grid-area: col8; }
+
+.col5 { grid-area: col5; }
+
+.col9 { grid-area: col9; }
+
+.col6 { grid-area: col6; }
+.content .table {
+    height: 100vh;
+}
+.content .view .box3 .flex10 {
+    gap: 0;
+}
+.content .view {
+    height: 950px;
+    margin-bottom: 10px;
+}
+.content .cards {
+    height: 810px;
+}
+}
+
+/* --- النهاية: Medium screens (md) --- */
+
+/* --- البداية: Large screens (lg) - 1024px --- */
+@media (min-width: 1024px) {
+  /* start content */
+  .content .flex2 .box .p5 {
+    font-size: 36px;
+  }
+  .content .view .box2 .flex8 .div1 {
+    width: fit-content;
+  }
+  .content .view .box2 .flex8 .div2 {
+    width: fit-content;
+  }
+  .content .view .box3 .flex10 .hello {
+    width: fit-content;
+  }
+  .content .view .box3 .flex10 .num {
+    width: fit-content;
+  }
+  .content .summary .box3 .flex10 .hello {
+    width: fit-content;
+  }
+  .content .summary .box3 .flex10 .num {
+    width: fit-content;
+  }
+  .content .flex50 .box .p5 {
+    font-size: 30px;
+}
+  /* end content */
+  .content .view {
+        height: 810px;
+        margin-bottom: 10px;
+    }
+    .content .view .box3 {
+    margin-top: 35px;
+
+}
+}
+/* --- النهاية: Large screens (lg) --- */
+
+/* --- البداية: Extra large screens (xl) - 1280px --- */
+@media (min-width: 1280px) {
+  /* start aside big */
+  .big {
+    right: 0;
+  }
+  /* end aside big */
+  /* start small aside */
+  .small {
+    right: -100%;
+  }
+  /* end small aside */
+  /* start content */
+  .content {
+    margin-right: 250px;
+    width: calc(100% - 250px);
+  }
+  .content .view .box2 .flex8 .div1 {
+    width: 100%;
+  }
+  .content .view .box2 .flex8 .div2 {
+    width: 100%;
+    text-align: end;
+  }
+  .content .view .box3 .flex10 .hello {
+    width: 100%;
+  }
+  .content .view .box3 .flex10 .num {
+    width: 100%;
+    text-align: end;
+  }
+  .content .summary .box3 .flex10 .hello {
+    width: 100%;
+  }
+  .content .summary .box3 .flex10 .num {
+    width: 100%;
+    text-align: end;
+  }
+  .content .table {
+    height: auto;
+}
+  /* end content */
+.container {  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+  grid-auto-columns: 1fr;
+  gap: 10px 10px;
+  grid-auto-flow: row;
+  grid-template-areas:
+    "col1 col1 col1 col1 col1 col1 col1 col1 col1"
+    "col2 col2 col2 col2 col2 col2 col2 col2 col2"
+    "col3 col3 col3 col4 col4 col4 col4 col4 col4"
+    "col5 col5 col5 col4 col4 col4 col4 col4 col4"
+    "col6 col6 col6 col7 col7 col7 col9 col9 col9"
+    "col6 col6 col6 col7 col7 col7 col9 col9 col9"
+    "col6 col6 col6 col8 col8 col8 col9 col9 col9"
+    "col6 col6 col6 col8 col8 col8 col9 col9 col9";
+}
+
+.col1 { grid-area: col1; }
+
+.col2 { grid-area: col2; }
+
+.col3 { grid-area: col3; }
+
+.col5 { grid-area: col5; }
+
+.col4 { grid-area: col4; }
+
+.col9 { grid-area: col9; }
+
+.col7 { grid-area: col7; }
+
+.col8 { grid-area: col8; }
+
+.col6 { grid-area: col6; }
+
+.content .payment {
+    margin-top: 10px;
+}
+.content .table-container {
+    height: 95%;
+}
+    .content .table table td {
+        padding-top: 11px;
+        padding-bottom: 12px;
+    }
+.content .summary .box3 .flex10 {
+    gap: 0;
+}
+.content .view .box3 .flex10 {
+    gap: 0;
+}
+      .content .summary {
+        margin-top: -104px;
+        height: 460px;
+    }
+.content .statics .chart {
+    margin-top: 60px;
+}
+.content .statics {
+    height: 340px;
+}
+.content .cards {
+    height: 829px;
+}
+.content .view {
+    height: 953px;
+}
+    .content .view .box3 {
+    margin-top: 20px;
+
+}
+}
+/* --- النهاية: Extra large screens (xl) --- */
+
+/* --- البداية: 2X large screens (2xl) - 1536px --- */
+@media (min-width: 1536px) {
+}
+/* --- النهاية: 2X large screens (2xl) --- */
